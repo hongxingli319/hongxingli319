@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+🔭 I’m Hongxing Li, a first-year Master’s student at Zhejiang University, working with [REAL Lab](https://github.com/ZJU-REAL).
+
+🌱 My research interests include spatial reasoning, multimodal reasoning, and multimodal agents.
+
+📫 Feel free to reach me at hongxing.li@zju.edu.cn
+
 <!--
 **hongxingli319/hongxingli319** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
