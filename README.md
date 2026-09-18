@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-🔭 I’m Hongxing Li, a first-year Master’s student at Zhejiang University, working with [REAL Lab](https://github.com/ZJU-REAL).
+🔭 I'm Hongxing Li, a PhD student at Zhejiang University, working with [REAL Lab](https://github.com/ZJU-REAL).
 
 🌱 My research interests include spatial reasoning, multimodal reasoning, and multimodal agents.
 
